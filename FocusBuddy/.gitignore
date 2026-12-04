@@ -1,0 +1,12 @@
+# Gradle
+.gradle/
+build/
+captures/
+.local.properties
+local.properties
+# IDE
+.idea/
+*.iml
+.DS_Store
+# Kotlin
+.kotlin/
